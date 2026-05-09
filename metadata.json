@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Ultra AI",
+  "description": "Matn, rasm va video tahlili bilan ishlovchi universal AI asistent",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["AI Text Generation", "AI Image Generation", "Multimodal Analysis"]
+}
